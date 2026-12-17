@@ -438,4 +438,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0450-delete-node-in-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0783-minimum-distance-between-bst-nodes) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
