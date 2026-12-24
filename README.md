@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0075-sort-colors) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0055-jump-game) |
 | [0091-decode-ways](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0678-valid-parenthesis-string) |
 | [2032-largest-odd-number-in-string](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/2032-largest-odd-number-in-string) |
