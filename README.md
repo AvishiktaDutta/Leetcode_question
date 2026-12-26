@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0455-assign-cookies](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0540-single-element-in-a-sorted-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0455-assign-cookies) |
 | [0908-middle-of-the-linked-list](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0908-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/2271-rearrange-array-elements-by-sign) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0912-sort-an-array) |
 | [2607-make-k-subarray-sums-equal](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/2607-make-k-subarray-sums-equal) |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0409-longest-palindrome) |
+| [0455-assign-cookies](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0678-valid-parenthesis-string) |
 | [2032-largest-odd-number-in-string](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/2032-largest-odd-number-in-string) |
 | [2607-make-k-subarray-sums-equal](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/2607-make-k-subarray-sums-equal) |
@@ -451,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/AvishiktaDutta/Leetcode_question/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
