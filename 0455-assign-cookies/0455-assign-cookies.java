@@ -3,8 +3,8 @@ class Solution {
         Arrays.sort(g);
         Arrays.sort(s);
 
-        int cookiePointer = 0;
         int childPointer = 0;
+        int cookiePointer = 0;
 
         while(childPointer < g.length && cookiePointer < s.length){
             if(s[cookiePointer] >= g[childPointer]){
@@ -12,6 +12,6 @@ class Solution {
             }
             cookiePointer++;
         }
-        return childPointer;
+        return childPointer;        
     }
 }
